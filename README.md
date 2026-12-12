@@ -17,6 +17,8 @@ Get the latest version from the **[Releases page](../../releases/latest)**. Down
 
 Windows 10 and 11 already include everything the tools need.
 
+> **Note:** GitHub adds "Source code (zip)" and "Source code (tar.gz)" files to every release. They contain only this page's README, license and guides, not the programs' source code. Download the `.exe` files instead.
+
 ### Checking your download
 
 Each release includes a `SHA256SUMS.txt` file. To check a download, open PowerShell in the folder with the file and run:
