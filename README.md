@@ -24,6 +24,10 @@ To uninstall, open **Settings > Apps > Installed apps**, find **ScreenCapture** 
 
 > **Note:** GitHub adds "Source code (zip)" and "Source code (tar.gz)" files to every release. They contain only this page's README, license and guides, not the programs' source code. Download `ScreenCaptureSetup.exe` instead.
 
+### If the installer will not run
+
+Some PCs do not allow setup programs. Download `ScreenCapture-Standalone.zip` from the **[latest release](../../releases/latest)** instead, extract it, and follow [README-Standalone.txt](README-Standalone.txt). The programs run without installing, and the included script can add them to your Start menu. You can also download just `ScreenCapture.exe` or `ScreenCaptureLive.exe`.
+
 ### Checking your download
 
 Each release includes a `SHA256SUMS.txt` file. To check a download, open PowerShell in the folder with the file and run:
