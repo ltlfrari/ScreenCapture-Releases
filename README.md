@@ -1,6 +1,6 @@
 # ScreenCapture and ScreenCaptureLive
 
-Two small, free Windows tools. Each is a single program file with nothing to install: download it and double-click.
+Two small, free Windows tools, installed together by one setup program.
 
 | Tool | What it does | User guide |
 |---|---|---|
@@ -11,27 +11,31 @@ Two small, free Windows tools. Each is a single program file with nothing to ins
 |---|---|
 | ![ScreenCapture main window](images/main.png) | ![ScreenCaptureLive main window](images/live_main.png) |
 
-## Download
+## Download and install
 
-Get the latest version from the **[Releases page](../../releases/latest)**. Download `ScreenCapture.exe`, `ScreenCaptureLive.exe`, or both.
+1. Get `ScreenCaptureSetup.exe` from the **[latest release](../../releases/latest)**.
+2. Run it and accept the license. Tick **Create desktop shortcuts** if you want them.
+3. Search for **ScreenCapture** or **ScreenCaptureLive** from the taskbar or Start menu. To keep one on the taskbar, right-click it and choose **Pin to taskbar**.
 
-Windows 10 and 11 already include everything the tools need.
+It installs for your own user account, so no administrator is needed. Windows 10 and 11 already include everything the tools need.
 
-> **Note:** GitHub adds "Source code (zip)" and "Source code (tar.gz)" files to every release. They contain only this page's README, license and guides, not the programs' source code. Download the `.exe` files instead.
+To uninstall, open **Settings > Apps > Installed apps**, find **ScreenCapture** and choose **Uninstall**. Your captures and recordings are not deleted.
+
+> **Note:** GitHub adds "Source code (zip)" and "Source code (tar.gz)" files to every release. They contain only this page's README, license and guides, not the programs' source code. Download `ScreenCaptureSetup.exe` instead.
 
 ### Checking your download
 
 Each release includes a `SHA256SUMS.txt` file. To check a download, open PowerShell in the folder with the file and run:
 
 ```powershell
-Get-FileHash .\ScreenCapture.exe -Algorithm SHA256
+Get-FileHash .\ScreenCaptureSetup.exe -Algorithm SHA256
 ```
 
-The hash shown should match the line for that file in `SHA256SUMS.txt`.
+The hash shown should match the one in `SHA256SUMS.txt`.
 
 ### Windows SmartScreen
 
-The programs are not code-signed, so Windows SmartScreen may show "Windows protected your PC" the first time you run one. If you downloaded it from this page, choose **More info**, then **Run anyway**.
+The setup program is not code-signed, so Windows SmartScreen may show "Windows protected your PC" when you run it. If you downloaded it from this page, choose **More info**, then **Run anyway**.
 
 ## License
 
