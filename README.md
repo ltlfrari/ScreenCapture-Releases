@@ -16,6 +16,7 @@ Two small, free Windows tools, installed together by one setup program.
 1. Get `ScreenCaptureSetup.exe` from the **[latest release](../../releases/latest)**.
 2. Run it and accept the license. Tick **Create desktop shortcuts** if you want them.
 3. Search for **ScreenCapture** or **ScreenCaptureLive** from the taskbar or Start menu. To keep one on the taskbar, right-click it and choose **Pin to taskbar**.
+4. To read a user guide, choose **Help > User Guide (PDF)** in either program, or search for **User Guide** from the Start menu.
 
 It installs for your own user account, so no administrator is needed. Windows 10 and 11 already include everything the tools need.
 
